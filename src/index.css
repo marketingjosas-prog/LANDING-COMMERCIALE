@@ -1,0 +1,329 @@
+@import "tailwindcss";
+
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-display: "Barlow Condensed", sans-serif;
+
+  --color-navy: #031c42;
+  --color-navy-mid: #0b2144;
+  --color-navy-card: #1c3258;
+  --color-gold: #A8834C;
+  --color-gold-cta: #A8834C;
+  --color-surface-bg: #f9f9f9;
+  --color-dark-text: #1a1c1c;
+  --color-muted-text: #44474e;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #1a1c1c;
+  background-color: #f9f9f9;
+  margin: 0;
+}
+
+#root {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  max-width: none;
+  animation: marquee 55s linear infinite;
+  user-select: none;
+  will-change: transform;
+}
+
+.logo-marquee img {
+  opacity: 0.88;
+  transition: opacity 0.25s ease, filter 0.25s ease;
+}
+
+.logo-marquee img:hover {
+  opacity: 1;
+  filter: brightness(1.35);
+}
+
+/* Stesso vetro opaco dell’header sticky */
+.satin-glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 8px 24px rgba(3, 28, 66, 0.06);
+}
+
+/* Landing /vendi-locale: un solo sistema di misure per testi, sezioni e pulsanti */
+@layer components {
+  .jsi-wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 20px; }
+  .jsi-sec { padding-block: 64px; scroll-margin-top: 72px; }
+  .jsi-eyebrow { font: 600 12px/1.3 Montserrat, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: #a8834c; }
+  .jsi-h1, .jsi-h2, .jsi-h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-wrap: balance; }
+  .jsi-h1 { font-size: clamp(44px, 5vw, 72px); line-height: 0.98; }
+  .jsi-h2 { font-size: clamp(36px, 4.4vw, 64px); line-height: 1.02; margin-top: 16px; }
+  .jsi-h3 { font-size: clamp(30px, 2.6vw, 36px); line-height: 1.05; }
+  .jsi-lead { font: 400 16px/1.65 Montserrat, sans-serif; max-width: 640px; margin-top: 16px; }
+  .jsi-body { font: 400 15px/1.65 Montserrat, sans-serif; }
+  .jsi-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding-inline: 24px; border-radius: 999px; font: 600 14px/1.2 Montserrat, sans-serif; cursor: pointer; transition: background-color 0.2s, color 0.2s; }
+}
+
+@media (min-width: 640px) {
+  .jsi-wrap { padding-inline: 32px; }
+}
+
+@media (min-width: 1024px) {
+  .jsi-sec { padding-block: 112px; }
+  .jsi-lead { font-size: 18px; }
+}
+
+.jsi-flip {
+  container-type: inline-size;
+  perspective: 1400px;
+  height: 300px;
+  border-radius: 24px;
+  position: relative;
+  background: none;
+  border: 0;
+  padding: 0;
+  display: block;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .jsi-flip {
+    height: 380px;
+    border-radius: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .jsi-flip {
+    height: 460px;
+  }
+}
+
+.jsi-flip-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  border-radius: inherit;
+}
+
+.jsi-flip-face {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+
+.jsi-flip-front {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+}
+
+.jsi-flip-front img,
+.jsi-flip-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.jsi-flip-front img {
+  object-fit: cover;
+}
+
+.jsi-flip-shade {
+  background: linear-gradient(180deg, rgba(10, 20, 40, 0.08) 18%, rgba(10, 20, 40, 0.78) 100%);
+}
+
+.jsi-flip-front h3,
+.jsi-flip-back h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1;
+  color: white;
+}
+
+.jsi-flip-back {
+  transform: rotateY(180deg);
+  background: #1d3258;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  color: white;
+}
+
+.jsi-flip-back::before {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #a8834c;
+}
+
+.jsi-flip-back p {
+  margin: 0;
+  font-family: Montserrat, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.jsi-flip:hover .jsi-flip-inner,
+.jsi-flip.is-flipped .jsi-flip-inner,
+.jsi-flip:focus-visible .jsi-flip-inner {
+  transform: rotateY(180deg);
+}
+
+/* Il metodo: come su josasimmobiliare.com/commerciale-hub */
+.jsi-method {
+  position: relative;
+  overflow: hidden;
+  background: #1d3258;
+}
+
+.jsi-method::before {
+  content: "";
+  position: absolute;
+  left: -40px;
+  bottom: 0;
+  height: 100%;
+  aspect-ratio: 186 / 153;
+  background: url("/logo-bianco.svg") left bottom / auto 100% no-repeat;
+  opacity: 0.07;
+  pointer-events: none;
+}
+
+.jsi-phases {
+  display: grid;
+  gap: 32px;
+  margin: 56px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jsi-phase {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-content: start;
+  row-gap: 8px;
+}
+
+.jsi-phase-num {
+  grid-row: span 2;
+  font: 600 56px/1 "Barlow Condensed", sans-serif;
+}
+
+.jsi-phase {
+  cursor: default;
+}
+
+.jsi-phase-num {
+  transition: color 0.25s ease;
+}
+
+.jsi-phase.is-active .jsi-phase-num {
+  color: #a8834c;
+}
+
+.jsi-phase h3 {
+  margin: 0;
+  font: 600 18px/1.3 Montserrat, sans-serif;
+}
+
+.jsi-phase p {
+  margin: 0;
+  font: 400 14px/22px Montserrat, sans-serif;
+  color: #b9c7dc;
+}
+
+@media (min-width: 1024px) {
+  .jsi-phases {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .jsi-phase {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .jsi-phase::before {
+    content: "";
+    height: 12px;
+    background:
+      radial-gradient(circle at 6px 6px, #a8834c 5.5px, transparent 6px),
+      linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)) 22px 50% / calc(100% - 22px) 1px no-repeat;
+  }
+
+  .jsi-phase p {
+    max-width: 230px;
+  }
+
+  .jsi-phase.is-active::before {
+    background:
+      radial-gradient(circle at 6px 6px, #a8834c 5.5px, transparent 6px),
+      linear-gradient(#a8834c, #a8834c) 22px 50% / calc(100% - 22px) 1px no-repeat;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-marquee {
+    animation: none;
+  }
+}

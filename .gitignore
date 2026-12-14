@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local Netlify folder
+.netlify
+
+# Temp / debug screenshots
+logo-align-check*.png
+*.tmp
+.tmp-pb.html
+_backup-vendi-locale/
+.DS_Store
+Thumbs.db
