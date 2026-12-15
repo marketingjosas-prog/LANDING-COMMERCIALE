@@ -1,0 +1,47 @@
+---- STATUS
+──────────────────────┐
+ Current Netlify User │
+──────────────────────┘
+[32mName: [39m              Luca Carloni
+[32mEmail: [39m             luca.carloni46@gmail.com
+[32mAuth token storage: [39moperating system's keychain
+────────────────────┐
+ Netlify Project Info  │
+────────────────────┘
+[32mAdmin URL: [39m  undefined
+[32mProject URL: [39mundefined
+[32mProject Id: [39m d8f78692-29f7-4690-9de8-d233e74f2e80
+
+---- SITES
+[33m⠋[39m Loading your projects
+[32m√[39m Loading your projects
+
+────────────────────────────┐
+ Current Netlify Projects │
+────────────────────────────┘
+
+Count: 5
+
+josas-planimetria-balestra - cb4f8907-2e20-4a00-8c03-c7b072e42ea0
+  url:  https://josas-planimetria-balestra.netlify.app
+  account: Gelato Buono
+─────────────────────────────────────────────────
+splendid-banoffee-cae6c9 - 08439e47-a950-4a80-be50-893e4176b4e2
+  url:  https://splendid-banoffee-cae6c9.netlify.app
+  account: Gelato Buono
+─────────────────────────────────────────────────
+josas-landing-commerciale-preview - 08691c63-77a1-4351-862d-340a52d16b9a
+  url:  https://josas-landing-commerciale-preview.netlify.app
+  account: Gelato Buono
+─────────────────────────────────────────────────
+effulgent-griffin-aba0bb - 4b81199b-a845-4269-a5f2-af1333f4ecfc
+  url:  https://effulgent-griffin-aba0bb.netlify.app
+  account: Gelato Buono
+─────────────────────────────────────────────────
+euphonious-youtiao-7f7357 - b333932b-e94b-4c8c-8d36-404feeae6526
+  url:  https://gelatinibuoni.it
+  repo: https://github.com/gelatinibuoni/gelatinibuoni-site
+  account: Gelato Buono
+─────────────────────────────────────────────────
+---- STATE
+nessun .netlify\state.json
