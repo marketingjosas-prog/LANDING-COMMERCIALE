@@ -149,7 +149,7 @@ export function VendiLocaleForm({
         <>
           <h2 className="jsi-h3 text-[#031c42]">Richiedi una consulenza</h2>
           <p className="font-montserrat text-[14px] leading-relaxed text-[#44474e] mt-2 mb-5">
-            Descrivi l’immobile commerciale che vuoi vendere o affittare : un consulente dedicato ti ricontatterà in tempi rapidi.
+            Descrivi l’immobile commerciale che vuoi vendere o affittare: un consulente dedicato ti ricontatterà in tempi rapidi.
           </p>
         </>
       )}

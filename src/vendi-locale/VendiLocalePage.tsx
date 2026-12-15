@@ -185,7 +185,7 @@ export function VendiLocalePage() {
   const openForm = () => setFormOpen(true);
 
   useEffect(() => {
-    document.title = 'Vendi il tuo immobile commerciale | Josas Immobiliare';
+    document.title = 'Vendi il tuo locale commerciale | Josas Immobiliare';
   }, []);
 
   return (
@@ -209,10 +209,10 @@ export function VendiLocalePage() {
                 <p className="jsi-eyebrow !text-[#C4A574]">Per proprietari di immobili commerciali</p>
               </div>
               <h1 className="jsi-h1 mt-4">
-                Vendi o affitta il tuo locale commerciale.
+                Vendi il tuo locale commerciale.
               </h1>
               <p className="jsi-lead text-white/90">
-                <strong className="font-semibold text-white">Valutiamo il tuo immobile commerciale</strong>, analizzandone le potenzialità in base al posizionamento e ai flussi di cassa che genera. Proponiamo il tuo locale ad acquirenti selezionati, affiancandoti in ogni fase fino alla chiusura dell’operazione.
+                <strong className="font-semibold text-white">Hai un immobile commerciale da vendere o affittare?</strong> Valutiamo il tuo asset analizzandone le potenzialità in base al posizionamento e ai flussi di cassa che genera. Proponiamo il tuo locale ad acquirenti selezionati, affiancandoti in ogni fase, fino alla chiusura dell’operazione.
               </p>
               <div className="mt-7 grid grid-cols-2 gap-3">
                 {stats.map((stat) => (
@@ -266,7 +266,7 @@ export function VendiLocalePage() {
             Un team dedicato per ogni tipo di operazione.
           </h2>
           <p className="jsi-lead text-[#44474e]">
-            Siamo specializzati nella vendita delle mura di locali commerciali, grandi superfici e locali GDO, e quando serve ti affianchiamo anche nella cessione dell’attività. Un team dedicato segue ogni operazione, con le competenze giuste per ciascun tipo di immobile.
+            Operiamo con successo nell’intermediazione di locali commerciali, grandi superfici e immobili in ambito Retail e Hospitality. Offriamo inoltre consulenza specialistica per la cessione di attività e rami d’azienda (licenze, avviamento, attrezzature, contratti), mettendo a disposizione tutta la nostra esperienza.
           </p>
           <ul className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4">
             {focusItems.map(({ icon: Icon, label }) => (
@@ -291,14 +291,11 @@ export function VendiLocalePage() {
           <h2 className="jsi-h2 text-[#031c42] max-w-4xl">
             Dalla stima alla chiusura dell’operazione, un unico interlocutore.
           </h2>
-          <p className="jsi-lead text-[#44474e]">
-            Per vendere bene un immobile commerciale servono due cose: un prezzo corretto e l’acquirente giusto. Seguiamo entrambe le fasi con un unico interlocutore, dalla prima stima alla firma.
-          </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 mt-10">
             <article className="bg-white rounded-[24px] p-6 sm:p-8 flex flex-col items-start">
               <h3 className="jsi-h3 text-[#031c42]">Valutazione e posizionamento</h3>
               <p className="jsi-body text-[#44474e] mt-4">
-                Stimiamo il valore del tuo immobile commerciale partendo dai dati analizzati. Flussi di cassa, canoni, vendite comparabili e domanda reale della zona.
+                Stimiamo il valore del tuo immobile commerciale partendo dai dati analizzati: flussi di cassa, canoni, vendite comparabili e domanda reale della zona.
               </p>
               <ul className="mt-6 mb-8 flex flex-col gap-3">
                 <Check>Studio dei flussi di cassa e dei canoni</Check>
@@ -316,12 +313,12 @@ export function VendiLocalePage() {
             <article className="bg-white rounded-[24px] p-6 sm:p-8 flex flex-col items-start">
               <h3 className="jsi-h3 text-[#031c42]">Ricerca dell’acquirente e trattativa</h3>
               <p className="jsi-body text-[#44474e] mt-4">
-                Proponiamo il tuo immobile a investitori, imprese e brand selezionati, scegliendo solo chi è realmente interessato.
+                Presentiamo il tuo immobile a un network selezionato di investitori, imprese e brand, scegliendo solo una clientela realmente interessata.
               </p>
               <ul className="mt-6 mb-8 flex flex-col gap-3">
-                <Check>Solo acquirenti realmente interessati</Check>
+                <Check>Contatti solo con acquirenti qualificati</Check>
                 <Check>Network di investitori, imprese e brand</Check>
-                <Check>Trattativa e contratti gestiti da noi</Check>
+                <Check>Gestione completa di trattativa e contratti</Check>
               </ul>
               <button
                 type="button"
